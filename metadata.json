@@ -1,0 +1,6 @@
+{
+  "name": "Media PDF Converter",
+  "description": "একটি পূর্ণাঙ্গ মোবাইল অ্যাপ্লিকেশন যা ইমেজ ও টেক্সটকে পিডিএফ এবং বিভিন্ন ফরম্যাটে (JPG, PNG, WEBP) কনভার্ট করে, সাইজ কাস্টমাইজেশন, ডুপ্লিকেট চেকিং, পাসওয়ার্ড প্রোটেকশন এবং ক্লাউড ব্যাকআপ সুবিধাসহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
